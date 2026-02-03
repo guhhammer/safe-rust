@@ -1,6 +1,6 @@
 [package]
 name = "safe-rust"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "A safety-oriented Rust crate that ensures your code is safe."
 license = "MIT OR Apache-2.0"
